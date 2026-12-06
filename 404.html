@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0c332c">
+  <meta name="description" content="ALL:GOLF — 찾으시는 페이지가 없습니다. 홈이나 시연 허브로 바로 이동할 수 있습니다.">
+  <meta name="robots" content="noindex">
+  <title>페이지를 찾을 수 없습니다 — ALL:GOLF</title>
+  <link rel="icon" id="nf-favicon" href="favicon.ico" sizes="any">
+  <style>
+    :root { --mint:#14b985; --mint-soft:#e8faf3; --ink:#0c2925; --muted:#6e807d; --line:#e7eeeb; --paper:#fff; --bg:#f6f8f7; --dark:#0c332c; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:#edf1ef; color:var(--ink); font-family:"Pretendard","Noto Sans KR",Arial,sans-serif; }
+    a { color:inherit; }
+    .app-shell { width:min(100%, 430px); min-height:100vh; margin:auto; background:var(--paper); position:relative; display:flex; flex-direction:column; box-shadow:0 0 30px #0000000c; }
+    .topbar { height:66px; padding:17px 19px 12px; display:flex; justify-content:space-between; align-items:center; }
+    .brand { color:var(--ink); font-weight:800; font-size:18px; text-decoration:none; display:inline-flex; align-items:center; }
+    .brand span { color:var(--mint); font-size:25px; line-height:1; margin-right:6px; vertical-align:-2px; }
+    main.nf { flex:1; padding:6px 19px 28px; }
+
+    .nf-card { border:1px solid #b4e8d3; border-radius:18px; background:linear-gradient(135deg,#f2fcf7,#eefaf4); padding:22px 19px 20px; position:relative; overflow:hidden; }
+    .nf-bubble { width:74px; height:74px; border-radius:50%; background:#b6f0d7; color:var(--dark); display:grid; place-content:center; text-align:center; font-size:11px; font-weight:800; letter-spacing:.5px; margin-bottom:14px; }
+    .nf-bubble strong { display:block; font-size:22px; letter-spacing:0; }
+    .kicker { color:var(--mint); font-weight:800; font-size:11px; letter-spacing:1px; }
+    .nf-card h1 { font-size:24px; line-height:1.33; letter-spacing:-1.1px; margin:8px 0 9px; }
+    .nf-card h1 em { color:var(--mint); font-style:normal; }
+    .nf-card p { margin:0; font-size:12px; line-height:1.65; color:var(--muted); overflow-wrap:anywhere; }
+
+    .nf-path { margin-top:14px; border:1px solid var(--line); background:#fff; border-radius:10px; padding:9px 11px; display:grid; gap:3px; }
+    .nf-path span { font-size:10px; color:var(--muted); font-weight:700; }
+    .nf-path code { font-family:"SFMono-Regular",Consolas,monospace; font-size:11px; color:#087e5a; overflow-wrap:anywhere; word-break:break-all; }
+
+    .nf-actions { display:grid; gap:9px; margin-top:18px; }
+    .btn { display:flex; align-items:center; justify-content:center; gap:7px; text-decoration:none; border-radius:11px; padding:14px 13px; font-size:13px; font-weight:800; text-align:center; min-width:0; }
+    .btn.primary { background:var(--dark); color:#fff; }
+    .btn.mint { background:var(--mint); color:#fff; }
+    .btn.outline { border:1px solid var(--mint); background:#fff; color:#078d64; }
+
+    .nf-quick { margin-top:22px; margin-bottom:8px; }
+    .nf-quick>b { font-size:14px; }
+    .nf-links { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:10px; }
+    .nf-links a { border:1px solid var(--line); border-radius:12px; padding:12px; text-decoration:none; display:grid; gap:3px; min-width:0; background:#fff; }
+    .nf-links b { font-size:12px; }
+    .nf-links small { font-size:10px; color:var(--muted); overflow-wrap:anywhere; }
+
+    .nf-foot { margin-top:auto; padding-top:20px; border-top:1px solid var(--line); }
+    .nf-foot p { margin:0; font-size:10px; color:var(--muted); line-height:1.7; }
+    .nf-foot b { color:#078d64; }
+
+    @media (max-width:360px) {
+      .nf-card { padding:18px 15px 17px; }
+      .nf-card h1 { font-size:21px; }
+      .nf-links { grid-template-columns:1fr; }
+    }
+    @media (min-width:700px) {
+      body { padding:25px 0; }
+      .app-shell { min-height:0; border-radius:22px; overflow:clip; margin:auto; }
+      main.nf { padding-bottom:24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="./" data-home-link data-target=""><span>&#9679;</span>ALL:GOLF</a>
+    </header>
+
+    <main class="nf">
+      <section class="nf-card">
+        <div class="nf-bubble" aria-hidden="true"><strong>404</strong>OUT OF<br>BOUNDS</div>
+        <div class="kicker">PAGE NOT FOUND</div>
+        <h1>찾으시는 페이지가<br><em>없어진 것 같아요</em></h1>
+        <p>주소가 바뀌었거나 삭제된 페이지입니다. 아래 버튼으로 원하는 화면에 바로 이동해 주세요.</p>
+
+        <div class="nf-path">
+          <span>요청하신 주소</span>
+          <code id="requested-path">—</code>
+        </div>
+
+        <div class="nf-actions">
+          <a class="btn primary" href="./" data-home-link data-target="">홈으로 가기</a>
+          <a class="btn mint" href="demo/" data-home-link data-target="demo/">시연 허브 둘러보기</a>
+          <a class="btn outline" href="./?page=list" data-home-link data-target="?page=list">골프장 예약 둘러보기</a>
+        </div>
+      </section>
+
+      <section class="nf-quick">
+        <b>자주 찾는 화면</b>
+        <div class="nf-links">
+          <a href="./?page=benefits" data-home-link data-target="?page=benefits"><b>혜택·쿠폰</b><small>진행 중인 혜택 보기</small></a>
+          <a href="./?page=my" data-home-link data-target="?page=my"><b>내 예약</b><small>예약 내역·취소 확인</small></a>
+          <a href="partner/" data-home-link data-target="partner/"><b>골프장 관리자</b><small>제휴 골프장 담당자</small></a>
+          <a href="admin/" data-home-link data-target="admin/"><b>본사 관리자</b><small>운영·통계·정산</small></a>
+        </div>
+      </section>
+
+      <footer class="nf-foot">
+        <p><b>ALL:GOLF</b> — 골프의 모든 예약 · 시연용 데모 사이트입니다. 실제 결제·예약은 이루어지지 않습니다.</p>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      /* GitHub Pages 프로젝트 경로(/all-golf-test/)와 루트 배포(/) 어디에 있어도 링크가 맞도록 기준 경로를 잡는다. */
+      var first = location.pathname.split('/').filter(Boolean)[0];
+      var base = first === 'all-golf-test' ? '/all-golf-test/' : '/';
+      var links = document.querySelectorAll('[data-home-link]');
+      for (var i = 0; i < links.length; i += 1) {
+        var target = links[i].getAttribute('data-target') || '';
+        links[i].setAttribute('href', base + target);
+      }
+      var favicon = document.getElementById('nf-favicon');
+      if (favicon) favicon.setAttribute('href', base + 'favicon.ico');
+      var pathBox = document.getElementById('requested-path');
+      if (pathBox) pathBox.textContent = location.pathname + location.search;
+    })();
+  </script>
+</body>
+</html>
